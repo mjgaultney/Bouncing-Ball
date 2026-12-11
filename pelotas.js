@@ -4,6 +4,8 @@ var positionY = 0;
 var velocity = 100;
 var reverse = false;
 var ball = document.getElementById("ball");
+// glide smoothly between positions instead of jumping
+ball.style.transition = "left 0.2s linear, top 0.2s linear";
 
 //write a function that can change the position of the html element "ball"
 function moveBall() {
